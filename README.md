@@ -52,8 +52,7 @@ Space information dashboard using NASA and other space-related APIs.
 
 ---
 
-## 📊 GitHub Stats
-
+## 📊 GitHub State 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CodeNexus456&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeNexus456&layout=compact&theme=tokyonight)
@@ -70,9 +69,9 @@ Space information dashboard using NASA and other space-related APIs.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeNexus456)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suraj-kumar-7a104032b/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://personal-portfolio-lac-seven-18.vercel.app/)
 
 ---
 
