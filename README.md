@@ -1,16 +1,81 @@
-## Hi there 👋
+# Hi 👋, I'm Suraj Kumar
 
-<!--
-**CodeNexus456/CodeNexus456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full Stack Developer | Java Programmer | DSA Enthusiast
 
-Here are some ideas to get you started:
+I’m a Computer Science student passionate about building modern, scalable and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on Full Stack Web Development
+- 🌱 Currently learning Node.js, Express.js, MongoDB & Backend Development
+- 💻 Skilled in HTML, CSS, JavaScript, React.js, Java
+- 🧠 Practicing Data Structures & Algorithms in Java
+- 🚀 Interested in Open Source, AI/ML and Cloud
+- 📫 How to reach me: [Email](mailto:your-email@gmail.com)
+- 🌐 Portfolio: [Visit My Portfolio](https://your-portfolio-link.com)
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+HTML • CSS • JavaScript • React.js • Bootstrap
+
+### Backend
+Node.js • Express.js • REST APIs
+
+### Database
+MongoDB • SQL • Firebase
+
+### Programming
+Java • JavaScript
+
+### Tools
+Git • GitHub • VS Code • Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 E-Commerce Website
+Full-stack e-commerce application with product listing, cart, authentication and API integration.
+
+### 🎬 Movie Explorer
+Movie search application using API integration with search and dynamic movie details.
+
+### 🚨 AI Emergency Response System
+Emergency response platform with location tracking, alerts and emergency assistance features.
+
+### 📚 Student Productivity Ecosystem
+Platform designed to help students manage resources, productivity and learning.
+
+### 🌌 Space Dashboard
+Space information dashboard using NASA and other space-related APIs.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CodeNexus456&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeNexus456&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=CodeNexus456&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeNexus456)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+
+---
+
+### 💡 "Code. Build. Learn. Repeat."
+
+⭐ Thanks for visiting my profile!
