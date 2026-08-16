@@ -9,8 +9,8 @@ I’m a Computer Science student passionate about building modern, scalable and 
 - 💻 Skilled in HTML, CSS, JavaScript, React.js, Java
 - 🧠 Practicing Data Structures & Algorithms in Java
 - 🚀 Interested in Open Source, AI/ML and Cloud
-- 📫 How to reach me: [Email](mailto:your-email@gmail.com)
-- 🌐 Portfolio: [Visit My Portfolio](https://your-portfolio-link.com)
+- 📫 How to reach me: [Email](mailto:ksurajkumar336@gmail.com)
+- 🌐 Portfolio: [Visit My Portfolio](https://personal-portfolio-lac-seven-18.vercel.app/)
 
 ---
 
@@ -23,13 +23,13 @@ HTML • CSS • JavaScript • React.js • Bootstrap
 Node.js • Express.js • REST APIs
 
 ### Database
-MongoDB • SQL • Firebase
+MongoDB • SQL 
 
 ### Programming
 Java • JavaScript
 
 ### Tools
-Git • GitHub • VS Code • Postman
+Git • GitHub • VS Code 
 
 ---
 
