@@ -52,10 +52,28 @@ Space information dashboard using NASA and other space-related APIs.
 
 ---
 
-## 📊 GitHub State 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CodeNexus456&show_icons=true&theme=tokyonight)
+## 🧠 DSA / Coding
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeNexus456&layout=compact&theme=tokyonight)
+### Java + Data Structures & Algorithms
+
+- Arrays
+- Strings
+- Sorting
+- Searching
+- Recursion
+- Linked List
+- Stack & Queue
+- Hashing
+- Trees
+- Graphs
+- Heap
+- Greedy
+- Dynamic Programming
+- Bit Manipulation
+
+### 🎯 Coding Goal
+
+> Consistently solving problems and improving problem-solving skills for software engineering interviews.
 
 ---
 
