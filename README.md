@@ -1,4 +1,4 @@
-# Hi 👋, I'm Suraj Kumar
+# Hi 👋, I'm Suraj
 
 ### 🚀 Full Stack Developer | Java Programmer | DSA Enthusiast
 
